@@ -1,3 +1,27 @@
+##COMANDOS DE USO OBLIGATORIO
+1) composer create-project laravel/laravel pedidos-app
+2) DB_CONNECTION=pgsql
+DB_HOST=127.0.0.1
+DB_PORT=5432
+DB_DATABASE=pedidos1
+DB_USERNAME=tu_usuario
+DB_PASSWORD=tu_contraseña
+3) php artisan make:model Pedido -m
+4) php artisan migrate
+5) php artisan make:seeder PedidoSeeder
+6) php artisan db:seed --class=PedidoSeeder
+7) php artisan make:controller PedidoController
+8) URL: http://localhost:8000/api/pedidos/1/estado
+
+Body (JSON):
+
+JSON
+{
+    "estado": "procesado"
+}
+
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400"></a></p>
 
 <p align="center">
